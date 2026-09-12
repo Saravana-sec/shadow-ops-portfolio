@@ -143,7 +143,7 @@ const fadeUp = {
 };
 
 const ExperienceSection = () => {
-  const [selectedTopic, setSelectedTopic] = useState<typeof learningTopics[0] | null>(null);
+  const [selectedTopic, setSelectedTopic] = useState<LearningTopic | null>(null);
 
   return (
     <section id="experience" className="py-24 relative overflow-hidden">
@@ -298,6 +298,23 @@ const ExperienceSection = () => {
                     ))}
                   </div>
                 </div>
+
+                {/* Blue team focus */}
+                {selectedTopic.details.focus && (
+                  <div className="rounded-lg border border-primary/20 bg-primary/5 p-4">
+                    <h4 className="font-mono text-[11px] uppercase tracking-[0.18em] text-primary mb-3">
+                      Advanced Blue Team Focus
+                    </h4>
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[11px] font-mono text-muted-foreground">
+                      {selectedTopic.details.focus.map((f, idx) => (
+                        <span key={f} className="flex items-center gap-2">
+                          {idx > 0 && <span className="text-primary/40">•</span>}
+                          {f}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
 
                 {/* Resources */}
                 <div>
