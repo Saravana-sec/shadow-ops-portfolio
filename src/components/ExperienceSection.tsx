@@ -1,30 +1,82 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Cloud, Network, Brain, BookOpen, Sparkles, ChevronRight, X, CheckCircle2, ExternalLink } from "lucide-react";
+import { ShieldCheck, Network, Brain, BookOpen, Sparkles, ChevronRight, X, CheckCircle2, ExternalLink } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
-const learningTopics = [
+type LearningTopic = {
+  icon: LucideIcon;
+  title: string;
+  description: string;
+  tags: string[];
+  details: {
+    overview: string;
+    topics: string[];
+    tools: string[];
+    resources: { name: string; url: string }[];
+    progress: number;
+    focus?: string[];
+  };
+};
+
+const learningTopics: LearningTopic[] = [
   {
-    icon: Cloud,
-    title: "Cloud Security",
+    icon: ShieldCheck,
+    title: "Defensive Security",
     description:
-      "Exploring AWS & Azure security architectures, IAM policies, cloud-native SIEM, and container security with a focus on misconfigurations and privilege escalation in multi-tenant environments.",
-    tags: ["AWS Security Hub", "Azure Sentinel", "Container Hardening", "IAM Exploitation"],
+      "Focused on defensive security, SOC operations, and advanced blue teaming — detecting, investigating, hunting, and responding to real-world threats across endpoints, networks, identities, cloud, and hybrid environments.",
+    tags: ["SOC Operations", "Blue Teaming", "Threat Hunting", "Incident Response"],
     details: {
       overview:
-        "Cloud infrastructure is the new attack surface. I'm learning how to secure, audit, and exploit cloud environments across AWS and Azure — understanding both the defender's and attacker's perspective.",
+        "Detection-first defense — building the telemetry pipelines, detection rules, and response workflows that turn raw logs into real investigations across endpoints, networks, identities, and cloud.",
       topics: [
-        "IAM privilege escalation & policy misconfiguration hunting",
-        "S3 bucket enumeration and access control auditing",
-        "Cloud-native SIEM setup with AWS Security Hub & Azure Sentinel",
-        "Container security — Docker escape techniques & Kubernetes RBAC",
-        "Serverless function exploitation (Lambda, Azure Functions)",
-        "Cloud forensics & incident response workflows",
+        "SOC operations — alert triage, incident investigation & escalation",
+        "SIEM engineering — Splunk, Microsoft Sentinel, Elastic & detection pipelines",
+        "Detection engineering — Sigma, YARA, KQL, SPL & custom detection rules",
+        "EDR/XDR — endpoint telemetry, behavioral detection & threat investigation",
+        "Threat hunting — hypothesis-driven hunting, MITRE ATT&CK mapping & IOC analysis",
+        "Network security monitoring — Zeek, Suricata, PCAP analysis & network detection",
+        "Incident response & DFIR — containment, timeline analysis & evidence handling",
+        "Windows & identity defense — Sysmon, PowerShell, AD attacks, Kerberos & privilege abuse",
+        "Cloud detection — AWS CloudTrail, GuardDuty, Azure Defender & Microsoft Sentinel",
+        "Malware analysis & threat intelligence — sandboxing, IOC enrichment & TTP profiling",
+        "Automation & purple teaming — SOAR playbooks, Python/Bash & ATT&CK coverage validation",
       ],
-      tools: ["AWS CLI", "ScoutSuite", "Prowler", "Pacu", "CloudSploit", "Trivy"],
+      tools: [
+        "Splunk",
+        "Microsoft Sentinel",
+        "Elastic Security",
+        "Wazuh",
+        "Sysmon",
+        "Zeek",
+        "Suricata",
+        "Velociraptor",
+        "Wireshark",
+        "Security Onion",
+        "Sigma",
+        "YARA",
+        "KQL / SPL",
+        "MITRE ATT&CK",
+        "TheHive / MISP",
+        "Python / PowerShell",
+      ],
+      focus: [
+        "Detection Engineering",
+        "Threat Hunting",
+        "DFIR",
+        "EDR/XDR",
+        "SIEM Engineering",
+        "Malware Analysis",
+        "Identity Defense",
+        "Cloud Detection",
+        "Network Detection",
+        "Threat Intelligence",
+        "SOAR",
+        "Purple Teaming",
+      ],
       resources: [
-        { name: "AWS Security Specialty prep", url: "https://aws.amazon.com/certification/certified-security-specialty/" },
-        { name: "HackTricks Cloud", url: "https://cloud.hacktricks.xyz/" },
+        { name: "MITRE ATT&CK Framework", url: "https://attack.mitre.org/" },
+        { name: "Blue Team Labs Online", url: "https://blueteamlabs.online/" },
       ],
       progress: 45,
     },
@@ -91,7 +143,7 @@ const fadeUp = {
 };
 
 const ExperienceSection = () => {
-  const [selectedTopic, setSelectedTopic] = useState<typeof learningTopics[0] | null>(null);
+  const [selectedTopic, setSelectedTopic] = useState<LearningTopic | null>(null);
 
   return (
     <section id="experience" className="py-24 relative overflow-hidden">
@@ -246,6 +298,23 @@ const ExperienceSection = () => {
                     ))}
                   </div>
                 </div>
+
+                {/* Blue team focus */}
+                {selectedTopic.details.focus && (
+                  <div className="rounded-lg border border-primary/20 bg-primary/5 p-4">
+                    <h4 className="font-mono text-[11px] uppercase tracking-[0.18em] text-primary mb-3">
+                      Advanced Blue Team Focus
+                    </h4>
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[11px] font-mono text-muted-foreground">
+                      {selectedTopic.details.focus.map((f, idx) => (
+                        <span key={f} className="flex items-center gap-2">
+                          {idx > 0 && <span className="text-primary/40">•</span>}
+                          {f}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
 
                 {/* Resources */}
                 <div>
