@@ -1,11 +1,9 @@
 import { motion } from "framer-motion";
-import { Skull, Flag, Zap, Clock } from "lucide-react";
+import { Skull, Flag } from "lucide-react";
 
 const stats = [
-  { icon: Flag, label: "CTFs Played", value: "5+", color: "text-primary" },
-  { icon: Skull, label: "Challenges Solved", value: "30+", color: "text-primary" },
-  { icon: Zap, label: "Best Rank", value: "#28", color: "text-primary" },
-  { icon: Clock, label: "Hours of Hacking", value: "200+", color: "text-primary" },
+  { icon: Flag, label: "CTFs Played", value: "10+", color: "text-primary" },
+  { icon: Skull, label: "Challenges Solved", value: "100+", color: "text-primary" },
 ];
 
 const CTFStatsSection = () => {
@@ -24,7 +22,7 @@ const CTFStatsSection = () => {
           </h3>
         </motion.div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
           {stats.map((stat, i) => (
             <motion.div
               key={stat.label}
