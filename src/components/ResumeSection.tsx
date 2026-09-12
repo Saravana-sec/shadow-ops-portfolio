@@ -260,7 +260,7 @@ const ResumeSection = () => {
                 Download the complete PDF with all details.
               </p>
               <Button variant="neon" asChild>
-                <a href="/Saravana-resume.pdf" download>
+                <a href="/Saravana-Priyan-Resume.pdf" download>
                   <Download className="w-4 h-4" />
                   Download Resume
                 </a>
