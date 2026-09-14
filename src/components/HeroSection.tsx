@@ -88,10 +88,8 @@ const HeroSection = () => {
           transition={{ delay: 3.8, duration: 0.6 }}
           className="max-w-2xl mx-auto text-muted-foreground mb-10 leading-relaxed"
         >
-          Learning to defend systems from the inside out — monitoring logs, investigating alerts,
-          hunting threats, analyzing IOCs, and understanding how incidents move across networks and
-          endpoints. Exploring SIEM, EDR, detection engineering, incident response, threat
-          intelligence, vulnerability management, and security governance.
+          Defending systems through threat detection, incident response, threat hunting, and
+          security monitoring.
         </motion.p>
 
         {/* CTAs */}
