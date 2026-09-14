@@ -5,17 +5,17 @@ const skillCategories = [
   {
     title: "Cybersecurity",
     icon: Shield,
-    skills: ["VAPT", "Penetration Testing", "Digital Forensics", "Network Security"],
+    skills: ["SOC Operations", "SIEM", "Digital Forensics", "Incident Response", "Network Security"],
   },
   {
     title: "Tools",
     icon: Terminal,
-    skills: ["Wireshark", "Nmap", "Burp Suite", "Metasploit", "Maltego"],
+    skills: ["Splunk", "Microsoft Sentinel", "Wireshark", "Wazuh", "Suricata"],
   },
   {
     title: "Programming",
     icon: Code,
-    skills: ["Python", "Java", "C++"],
+    skills: ["Python", "Java", "Bash", "PowerShell"],
   },
   {
     title: "Web",
