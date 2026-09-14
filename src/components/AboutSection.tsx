@@ -2,10 +2,12 @@ import { motion } from "framer-motion";
 
 const points = [
   "Computer Science Engineering student specializing in Cybersecurity",
-  "Strong interest in network security, penetration testing, and cyber forensics",
-  "Hands-on builder of real-world security tools and attack simulations",
-  "Active CTF player with practical exploitation experience",
-  "Chill personality but intensely focused on tech 😄",
+  "Focused on defensive security, SOC operations, and security monitoring",
+  "Hands-on experience building security tools, monitoring workflows, and attack simulations",
+  "Developing skills in SIEM, EDR, threat hunting, incident response, log analysis, and detection engineering",
+  "Exploring GRC, security risk management, compliance frameworks, and security operations",
+  "Active CTF player with practical experience in offensive security and real-world attack techniques",
+  "Constantly learning how attackers operate to build stronger defenses",
 ];
 
 const AboutSection = () => {
@@ -67,8 +69,8 @@ const AboutSection = () => {
             className="grid grid-cols-2 gap-4"
           >
             {[
-              { label: "Projects Built", value: "8+" },
-              { label: "CTF Competitions", value: "5+" },
+              { label: "Projects Built", value: "15+" },
+              { label: "CTF Competitions", value: "10+" },
               { label: "Tools Developed", value: "6+" },
               { label: "Security Domains", value: "4+" },
             ].map((stat) => (
