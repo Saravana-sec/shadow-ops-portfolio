@@ -18,11 +18,6 @@ const skillCategories = [
     skills: ["Python", "Java", "Bash", "PowerShell"],
   },
   {
-    title: "Web",
-    icon: Globe,
-    skills: ["Java", "FastAPI", "Tailwind CSS"],
-  },
-  {
     title: "Other",
     icon: Search,
     skills: ["OSINT", "Malware Analysis", "IoT Security", "Docker", "DFIR"],
