@@ -28,7 +28,7 @@ const useTypingEffect = (text: string, speed = 50, delay = 500) => {
 const HeroSection = () => {
   const { displayed: name, done: nameDone } = useTypingEffect("Saravana Priyan", 80, 300);
   const { displayed: tagline, done: taglineDone } = useTypingEffect(
-    "Breaking systems. Securing futures.",
+    "Logs don't lie. Threats leave traces.",
     40,
     1800
   );
@@ -71,7 +71,7 @@ const HeroSection = () => {
           transition={{ delay: 3.5, duration: 0.6 }}
           className="flex flex-wrap justify-center gap-3 mb-8"
         >
-          {["Cybersecurity Student", "Aspiring Security Researcher", "CTF Player"].map((role) => (
+          {["SOC Operations", "Blue Team Security", "GRC Practitioner"].map((role) => (
             <span
               key={role}
               className="px-4 py-1.5 rounded-full border border-primary/30 text-primary/80 text-sm font-mono bg-primary/5"
@@ -88,8 +88,10 @@ const HeroSection = () => {
           transition={{ delay: 3.8, duration: 0.6 }}
           className="max-w-2xl mx-auto text-muted-foreground mb-10 leading-relaxed"
         >
-          Passionate about offensive security, penetration testing, and building tools that expose
-          vulnerabilities before adversaries do. Turning curiosity into capability, one exploit at a time.
+          Learning to defend systems from the inside out — monitoring logs, investigating alerts,
+          hunting threats, analyzing IOCs, and understanding how incidents move across networks and
+          endpoints. Exploring SIEM, EDR, detection engineering, incident response, threat
+          intelligence, vulnerability management, and security governance.
         </motion.p>
 
         {/* CTAs */}
