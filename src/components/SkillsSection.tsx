@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Shield, Terminal, Code, Globe, Search } from "lucide-react";
+import { Shield, Terminal, Code, Search } from "lucide-react";
 
 const skillCategories = [
   {
@@ -16,11 +16,6 @@ const skillCategories = [
     title: "Programming",
     icon: Code,
     skills: ["Python", "Java", "Bash", "PowerShell"],
-  },
-  {
-    title: "Web",
-    icon: Globe,
-    skills: ["Java", "FastAPI", "Tailwind CSS"],
   },
   {
     title: "Other",

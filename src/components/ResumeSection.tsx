@@ -36,13 +36,55 @@ const awards = [
   { year: "2025", rank: "Finalist", name: "Smart India Hackathon (SIH) 2025" },
 ];
 
-const skills = [
-  "Penetration Testing & Bug Bounty",
-  "Network Security & Honeypot Servers",
-  "Linux Security Tools & Scripting",
-  "Wireshark · Maltego · Metasploit",
-  "Hardware / IoT Security",
-  "N8N Workflow Automation",
+const skillGroups = [
+  {
+    label: "Languages",
+    items: ["Java", "FastAPI", "Tailwind CSS", "Bash Scripting"],
+  },
+  {
+    label: "Security Tools",
+    items: [
+      "Splunk",
+      "Sentinel",
+      "Elastic",
+      "SIEM",
+      "EDR/XDR",
+      "Wazuh",
+      "Zeek",
+      "Snort",
+      "Wireshark",
+      "Nessus",
+      "Nmap",
+      "Burp Suite",
+      "Hydra",
+      "CrowdStrike",
+      "Gobuster",
+      "Maltego",
+      "OpenVAS",
+      "Nikto",
+    ],
+  },
+  {
+    label: "Network Security",
+    items: [
+      "TCP/IP",
+      "UDP",
+      "DNS",
+      "DHCP",
+      "ARP",
+      "ICMP",
+      "NAT",
+      "VPN",
+      "SMTP",
+      "HTTP/HTTPS",
+      "Traffic Analysis",
+      "DPI",
+      "PCAP",
+      "Protocol Analysis",
+      "Firewall Management",
+      "IDS/IPS",
+    ],
+  },
 ];
 
 const fadeUp = {
@@ -154,16 +196,25 @@ const ResumeSection = () => {
                 <Code className="w-5 h-5 text-primary" />
                 <h3 className="font-mono font-bold text-lg">Technical Arsenal</h3>
               </div>
-              <div className="flex flex-wrap gap-2">
-                {skills.map((skill, i) => (
-                  <motion.span
-                    key={skill}
-                    custom={i}
-                    variants={fadeUp}
-                    className="px-3 py-1.5 text-xs font-mono rounded-md bg-primary/10 text-primary border border-primary/20"
-                  >
-                    {skill}
-                  </motion.span>
+              <div className="space-y-4">
+                {skillGroups.map((group, gi) => (
+                  <div key={group.label}>
+                    <div className="font-mono text-[11px] uppercase tracking-widest text-primary/60 mb-2">
+                      {group.label}
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                      {group.items.map((skill, i) => (
+                        <motion.span
+                          key={skill}
+                          custom={gi + i}
+                          variants={fadeUp}
+                          className="px-3 py-1.5 text-xs font-mono rounded-md bg-primary/10 text-primary border border-primary/20"
+                        >
+                          {skill}
+                        </motion.span>
+                      ))}
+                    </div>
+                  </div>
                 ))}
               </div>
             </motion.div>
