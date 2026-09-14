@@ -36,13 +36,55 @@ const awards = [
   { year: "2025", rank: "Finalist", name: "Smart India Hackathon (SIH) 2025" },
 ];
 
-const skills = [
-  "Penetration Testing & Bug Bounty",
-  "Network Security & Honeypot Servers",
-  "Linux Security Tools & Scripting",
-  "Wireshark · Maltego · Metasploit",
-  "Hardware / IoT Security",
-  "N8N Workflow Automation",
+const skillGroups = [
+  {
+    label: "Languages",
+    items: ["Java", "FastAPI", "Tailwind CSS", "Bash Scripting"],
+  },
+  {
+    label: "Security Tools",
+    items: [
+      "Splunk",
+      "Sentinel",
+      "Elastic",
+      "SIEM",
+      "EDR/XDR",
+      "Wazuh",
+      "Zeek",
+      "Snort",
+      "Wireshark",
+      "Nessus",
+      "Nmap",
+      "Burp Suite",
+      "Hydra",
+      "CrowdStrike",
+      "Gobuster",
+      "Maltego",
+      "OpenVAS",
+      "Nikto",
+    ],
+  },
+  {
+    label: "Network Security",
+    items: [
+      "TCP/IP",
+      "UDP",
+      "DNS",
+      "DHCP",
+      "ARP",
+      "ICMP",
+      "NAT",
+      "VPN",
+      "SMTP",
+      "HTTP/HTTPS",
+      "Traffic Analysis",
+      "DPI",
+      "PCAP",
+      "Protocol Analysis",
+      "Firewall Management",
+      "IDS/IPS",
+    ],
+  },
 ];
 
 const fadeUp = {
