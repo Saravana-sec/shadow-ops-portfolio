@@ -196,16 +196,25 @@ const ResumeSection = () => {
                 <Code className="w-5 h-5 text-primary" />
                 <h3 className="font-mono font-bold text-lg">Technical Arsenal</h3>
               </div>
-              <div className="flex flex-wrap gap-2">
-                {skills.map((skill, i) => (
-                  <motion.span
-                    key={skill}
-                    custom={i}
-                    variants={fadeUp}
-                    className="px-3 py-1.5 text-xs font-mono rounded-md bg-primary/10 text-primary border border-primary/20"
-                  >
-                    {skill}
-                  </motion.span>
+              <div className="space-y-4">
+                {skillGroups.map((group, gi) => (
+                  <div key={group.label}>
+                    <div className="font-mono text-[11px] uppercase tracking-widest text-primary/60 mb-2">
+                      {group.label}
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                      {group.items.map((skill, i) => (
+                        <motion.span
+                          key={skill}
+                          custom={gi + i}
+                          variants={fadeUp}
+                          className="px-3 py-1.5 text-xs font-mono rounded-md bg-primary/10 text-primary border border-primary/20"
+                        >
+                          {skill}
+                        </motion.span>
+                      ))}
+                    </div>
+                  </div>
                 ))}
               </div>
             </motion.div>
