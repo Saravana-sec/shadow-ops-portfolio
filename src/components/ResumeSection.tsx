@@ -25,6 +25,9 @@ const certifications = [
   "Cybersecurity Fundamentals (IBM)",
   "Networking Basics — 2024",
   "CSX - Cybersecurity Fundamentals",
+  "TryHackMe — AI Security",
+  "TryHackMe — SOC Level 1",
+  "APIsec — API Security Fundamentals ’25 (OWASP API Security, API Authentication, API Documentation, Securing API Servers)",
 ];
 
 const awards = [
