@@ -19,6 +19,8 @@ const education = [
 ];
 
 const certifications = [
+  "TryHackMe — AI Security",
+  "TryHackMe — SOC Level 1",
   "CompTIA PenTest+ (TryHackMe) — 2025",
   "Google Cybersecurity Professional — 2024",
   "Certified Ethical Hacker (CEH)",
