@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { FileText, Download, Award, GraduationCap, Briefcase, Shield, Code } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import resumeAsset from "@/assets/Saravana-Priyan-Resume.pdf.asset.json";
 
 const education = [
   {
@@ -314,7 +315,7 @@ const ResumeSection = () => {
                 Download the complete PDF with all details.
               </p>
               <Button variant="neon" asChild>
-                <a href="/Saravana-Priyan-Resume.pdf" download>
+                <a href={resumeAsset.url} download="Saravana-Priyan-Resume.pdf">
                   <Download className="w-4 h-4" />
                   Download Resume
                 </a>
