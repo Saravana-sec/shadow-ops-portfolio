@@ -272,6 +272,11 @@ const ResumeSection = () => {
               <div className="space-y-4">
                 {[
                   {
+                    title: "TryHackMe — Top 2% Global",
+                    period: "145-day streak",
+                    desc: "Fully focused on corporate blue teaming security.",
+                  },
+                  {
                     title: "Vice President — CyberCom Club",
                     period: "Oct 2024 – Mar 2026",
                     desc: "Led 60+ engineers in scalable cybersecurity learning pipelines with SIEM platforms and threat-hunting labs.",
