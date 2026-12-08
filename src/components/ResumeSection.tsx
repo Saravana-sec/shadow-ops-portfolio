@@ -9,7 +9,7 @@ const education = [
     degree: "B.E in CSE - Cybersecurity",
     period: "Expected 2027",
     location: "Chennai, IN",
-    gpa: "8.01 / 10.0",
+    gpa: "7.59 / 10.0",
   },
   {
     school: "Velammal School",
