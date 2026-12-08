@@ -36,7 +36,7 @@ const awards = [
   { year: "2025", rank: "127th / 972", name: "K17 CTF — UNSW SecSoc" },
   { year: "2025", rank: "37th / 134", name: "ACNCTF '25 — Amrita Cybernation" },
   { year: "2025", rank: "National", name: "CTF — Indian Army Terrier Cyber Quest '25" },
-  { year: "2025", rank: "7th / 53", name: "Flag Rush 2.0" },
+  { year: "2025", rank: "7th / 53", name: "Flag Rush 2.0 CTF" },
   { year: "2025", rank: "Finalist", name: "Smart India Hackathon (SIH) 2025" },
 ];
 
