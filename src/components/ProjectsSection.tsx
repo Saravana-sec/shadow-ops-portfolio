@@ -6,6 +6,28 @@ import { Button } from "@/components/ui/button";
 
 const projects = [
   {
+    title: "Splunk SOC Homelab — SIEM Deployment & Monitoring",
+    desc: "Deployed Splunk SIEM with Sysmon and Suricata IDS for centralized log collection, correlation, and continuous monitoring.",
+    tags: ["Splunk", "Sysmon", "Suricata", "SIEM"],
+    details: [
+      "Connected Sysmon endpoint events and Suricata IDS alerts to Splunk for centralized security monitoring.",
+      "Built correlation searches to investigate related endpoint and network events across collected logs.",
+      "Simulated attack and defense scenarios, then mapped detections to MITRE ATT&CK techniques.",
+      "Reviewed and tuned alerts to reduce detection gaps and improve signal quality.",
+    ],
+  },
+  {
+    title: "SAIL — SOC Operations & Incident Response Workflows",
+    desc: "Designed a simulated SOC for detection, alert correlation, IOC triage, and investigation.",
+    tags: ["Splunk", "Python", "Sigma", "Incident Response"],
+    details: [
+      "Modeled an end-to-end incident workflow from security-event detection through alert correlation, IOC triage, and investigation.",
+      "Automated log parsing and event enrichment in Python to support faster incident-response triage.",
+      "Integrated Splunk and Suricata IDS for security-event monitoring, with Sigma rules for detection logic.",
+      "Mapped detections and investigation context to MITRE ATT&CK for technique-focused analysis.",
+    ],
+  },
+  {
     title: "Windows Vulnerability Tester",
     desc: "Scans and identifies vulnerabilities in Windows systems.",
     tags: ["Python", "Security"],
@@ -79,16 +101,25 @@ const projects = [
     ],
   },
   {
-    title: "SSH Honeypot Server",
-    desc: "Python-based SSH honeypot using Twisted Conch. Emulates SSH-2.0 protocol, captures attacker behavior for threat intelligence.",
-    tags: ["Python", "Threat Intel", "Defensive"],
-    github: "https://github.com/Saravana-sec",
+    title: "SSH Honeypot Server — Threat Hunting & Threat Intelligence",
+    desc: "Built a low-interaction SSH honeypot to capture brute-force activity, credential spraying, and attacker techniques for analysis.",
+    tags: ["Python", "SSH", "Threat Hunting", "Threat Intel"],
     details: [
-      "Built using Twisted Conch framework with full SSH-2.0 protocol emulation.",
-      "Handles key exchange (KEX) negotiation and simulates realistic shell sessions.",
-      "Deploys a fake interactive shell that logs all attacker commands and keystrokes.",
-      "Stores captured data in structured format for threat intelligence analysis.",
-      "Detects brute-force patterns, credential stuffing, and lateral movement attempts.",
+      "Logged SSH authentication attempts, captured commands, and attacker TTPs in a controlled low-interaction environment.",
+      "Hunted recurring attacker patterns in collected session and authentication logs.",
+      "Automated IOC generation and attack-trend visualization to support threat-intelligence analysis.",
+      "Used observed activity to examine brute-force and credential-spraying behavior over time.",
+    ],
+  },
+  {
+    title: "Detection-as-Code & Automated Response Pipeline",
+    desc: "Detection engineering and SOAR workflows connecting tested Sigma detections with automated alert enrichment and response.",
+    tags: ["Sigma", "Splunk SPL", "n8n", "SOAR"],
+    details: [
+      "Managed Sigma detections in version control and translated rules into Splunk SPL queries.",
+      "Added automated tests that run detections against simulated attack logs before deployment.",
+      "Orchestrated n8n playbooks to enrich alerts with VirusTotal and AbuseIPDB threat intelligence, open cases, and trigger containment actions.",
+      "Tracked MITRE ATT&CK coverage and false-positive rates to guide detection tuning and reduce analyst triage time.",
     ],
   },
   {
@@ -183,13 +214,15 @@ const ProjectsSection = () => {
                   ))}
                 </div>
               </div>
-              <div className="mt-4">
-                <Button variant="neon" size="sm" asChild>
-                  <a href={selected.github} target="_blank" rel="noopener noreferrer">
-                    View on GitHub
-                  </a>
-                </Button>
-              </div>
+              {selected.github && (
+                <div className="mt-4">
+                  <Button variant="neon" size="sm" asChild>
+                    <a href={selected.github} target="_blank" rel="noopener noreferrer">
+                      View on GitHub
+                    </a>
+                  </Button>
+                </div>
+              )}
             </>
           )}
         </DialogContent>
