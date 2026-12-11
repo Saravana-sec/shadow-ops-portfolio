@@ -71,7 +71,7 @@ const HeroSection = () => {
           transition={{ delay: 3.5, duration: 0.6 }}
           className="flex flex-wrap justify-center gap-3 mb-8"
         >
-          {["SOC Operations", "Blue Team Security", "GRC Practitioner"].map((role) => (
+          {["SOC Operations", "Blue Team Security"].map((role) => (
             <span
               key={role}
               className="px-4 py-1.5 rounded-full border border-primary/30 text-primary/80 text-sm font-mono bg-primary/5"
